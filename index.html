@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelNest — Explore the World with Us</title>
+  <meta name="description" content="TravelNest is your trusted travel partner for unforgettable adventures, breathtaking destinations, and seamless trip planning.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#home" class="navbar__logo">Travel<span>Nest</span></a>
+
+      <nav class="navbar__nav" id="navMenu">
+        <ul class="navbar__links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#destinations" class="nav-link">Destinations</a></li>
+          <li><a href="#packages" class="nav-link">Packages</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#packages" class="btn btn--primary navbar__cta">Book Now</a>
+
+      <!-- Hamburger menu for mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="home">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow fade-in">Your journey starts here</p>
+      <h1 class="hero__title fade-in">Explore the World with Us</h1>
+      <p class="hero__subtitle fade-in">Discover breathtaking destinations, unforgettable adventures, and create memories that last forever.</p>
+      <div class="hero__buttons fade-in">
+        <a href="#destinations" class="btn btn--primary">Explore Now</a>
+        <a href="#packages" class="btn btn--outline">Book Now</a>
+      </div>
+    </div>
+    <a href="#destinations" class="hero__scroll" aria-label="Scroll to destinations">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ POPULAR DESTINATIONS ============ -->
+  <section class="destinations" id="destinations">
+    <div class="container">
+      <p class="section__eyebrow fade-in">Handpicked for you</p>
+      <h2 class="section__title fade-in">Popular Destinations</h2>
+      <p class="section__subtitle fade-in">From mountain peaks to island shores — find the trip that calls to you.</p>
+
+      <div class="destinations__grid">
+
+        <!-- Destination Card 1 -->
+        <article class="dest-card fade-in">
+          <div class="dest-card__img">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Rice terraces and temple in Bali, Indonesia" loading="lazy">
+            <span class="dest-card__price">$899</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Bali, Indonesia</h3>
+            <p>Lush jungles, sacred temples, and turquoise beaches on the Island of the Gods.</p>
+            <a href="#contact" class="btn btn--small">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Destination Card 2 -->
+        <article class="dest-card fade-in">
+          <div class="dest-card__img">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Eiffel Tower in Paris, France" loading="lazy">
+            <span class="dest-card__price">$1,299</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Paris, France</h3>
+            <p>Timeless romance, world-class art, and pastry-filled mornings by the Seine.</p>
+            <a href="#contact" class="btn btn--small">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Destination Card 3 -->
+        <article class="dest-card fade-in">
+          <div class="dest-card__img">
+            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80" alt="Snow-covered Swiss Alps" loading="lazy">
+            <span class="dest-card__price">$1,599</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Swiss Alps</h3>
+            <p>Crisp mountain air, alpine villages, and views that make you stop and stare.</p>
+            <a href="#contact" class="btn btn--small">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Destination Card 4 -->
+        <article class="dest-card fade-in">
+          <div class="dest-card__img">
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=800&q=80" alt="Overwater bungalows in the Maldives" loading="lazy">
+            <span class="dest-card__price">$2,199</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Maldives</h3>
+            <p>Overwater villas, coral reefs, and water so clear it feels like glass.</p>
+            <a href="#contact" class="btn btn--small">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Destination Card 5 -->
+        <article class="dest-card fade-in">
+          <div class="dest-card__img">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80" alt="White buildings overlooking the sea in Santorini, Greece" loading="lazy">
+            <span class="dest-card__price">$1,449</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Santorini, Greece</h3>
+            <p>Whitewashed cliffside towns and sunsets that light up the Aegean Sea.</p>
+            <a href="#contact" class="btn btn--small">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Destination Card 6 -->
+        <article class="dest-card fade-in">
+          <div class="dest-card__img">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai skyline at dusk" loading="lazy">
+            <span class="dest-card__price">$1,099</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Dubai, UAE</h3>
+            <p>Futuristic skylines, golden deserts, and luxury at every turn.</p>
+            <a href="#contact" class="btn btn--small">Book Now</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="why-us" id="about">
+    <div class="container">
+      <p class="section__eyebrow fade-in">Travel with confidence</p>
+      <h2 class="section__title fade-in">Why Choose Us</h2>
+      <p class="section__subtitle fade-in">We take care of the details so you can focus on the adventure.</p>
+
+      <div class="why-us__grid">
+
+        <div class="feature-card fade-in">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Best Price Guarantee</h3>
+          <p>Transparent pricing with no hidden fees — we match any lower price you find.</p>
+        </div>
+
+        <div class="feature-card fade-in">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 6v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>Trusted Guides</h3>
+          <p>Local, licensed guides who know every hidden gem along your route.</p>
+        </div>
+
+        <div class="feature-card fade-in">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11Z"/></svg>
+          </div>
+          <h3>Safe Travel</h3>
+          <p>Comprehensive insurance and 24-hour on-ground support for peace of mind.</p>
+        </div>
+
+        <div class="feature-card fade-in">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </div>
+          <h3>24/7 Support</h3>
+          <p>Real humans, always reachable — before, during, and after your trip.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRAVEL PACKAGES ============ -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <p class="section__eyebrow fade-in">Flexible plans</p>
+      <h2 class="section__title fade-in">Travel Packages</h2>
+      <p class="section__subtitle fade-in">Pick the plan that fits your pace, comfort, and budget.</p>
+
+      <div class="packages__grid">
+
+        <!-- Basic Package -->
+        <div class="price-card fade-in">
+          <h3 class="price-card__name">Basic</h3>
+          <p class="price-card__desc">For the independent explorer</p>
+          <p class="price-card__price">$499<span>/ trip</span></p>
+          <ul class="price-card__list">
+            <li>3 destinations included</li>
+            <li>Standard accommodation</li>
+            <li>Group tour guide</li>
+            <li>Airport pickup</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline price-card__btn">Choose Basic</a>
+        </div>
+
+        <!-- Premium Package (highlighted) -->
+        <div class="price-card price-card--featured fade-in">
+          <span class="price-card__badge">Most Popular</span>
+          <h3 class="price-card__name">Premium</h3>
+          <p class="price-card__desc">Our best-balanced adventure</p>
+          <p class="price-card__price">$999<span>/ trip</span></p>
+          <ul class="price-card__list">
+            <li>6 destinations included</li>
+            <li>4-star accommodation</li>
+            <li>Private tour guide</li>
+            <li>Airport pickup &amp; drop-off</li>
+            <li>Daily breakfast included</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary price-card__btn">Choose Premium</a>
+        </div>
+
+        <!-- Luxury Package -->
+        <div class="price-card fade-in">
+          <h3 class="price-card__name">Luxury</h3>
+          <p class="price-card__desc">For the once-in-a-lifetime trip</p>
+          <p class="price-card__price">$1,999<span>/ trip</span></p>
+          <ul class="price-card__list">
+            <li>Unlimited destinations</li>
+            <li>5-star accommodation</li>
+            <li>Dedicated concierge</li>
+            <li>Private transfers</li>
+            <li>All meals included</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline price-card__btn">Choose Luxury</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials">
+    <div class="container">
+      <p class="section__eyebrow fade-in">Kind words</p>
+      <h2 class="section__title fade-in">What Our Travelers Say</h2>
+      <p class="section__subtitle fade-in">Real trips, real stories, real memories.</p>
+
+      <div class="testimonials__grid">
+
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"TravelNest planned our entire Santorini trip down to the last detail. Everything was seamless from start to finish."</p>
+          <div class="testimonial-card__profile">
+            <img src="https://i.pravatar.cc/150?img=32" alt="Portrait of Sarah Mitchell" loading="lazy">
+            <div>
+              <h4>Sarah Mitchell</h4>
+              <span>Santorini, Greece</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Our guide in Bali felt like a friend showing us around, not a stranger reading from a script. Truly unforgettable."</p>
+          <div class="testimonial-card__profile">
+            <img src="https://i.pravatar.cc/150?img=12" alt="Portrait of James Carter" loading="lazy">
+            <div>
+              <h4>James Carter</h4>
+              <span>Bali, Indonesia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Booking was effortless and the Premium package was worth every cent. We're already planning our next trip with them."</p>
+          <div class="testimonial-card__profile">
+            <img src="https://i.pravatar.cc/150?img=47" alt="Portrait of Amelia Rossi" loading="lazy">
+            <div>
+              <h4>Amelia Rossi</h4>
+              <span>Swiss Alps</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CALL TO ACTION ============ -->
+  <section class="cta">
+    <div class="container cta__inner fade-in">
+      <h2>Ready for Your Next Adventure?</h2>
+      <p>Let's turn your travel wish list into a trip you'll talk about for years.</p>
+      <a href="#contact" class="btn btn--primary btn--large">Book Your Trip</a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+
+      <div class="footer__col">
+        <a href="#home" class="navbar__logo footer__logo">Travel<span>Nest</span></a>
+        <p>Helping travelers explore the world since 2015 — one unforgettable trip at a time.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.6a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5v.1a4.1 4.1 0 0 0 3.3 4 4.2 4.2 0 0 1-1.9.1 4.1 4.1 0 0 0 3.8 2.9A8.3 8.3 0 0 1 2 18.4a11.6 11.6 0 0 0 6.3 1.9c7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.2Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Travel Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact Us</h4>
+        <ul class="footer__contact">
+          <li>221B Voyager Lane, San Francisco, CA</li>
+          <li>+1 (555) 019-2837</li>
+          <li>hello@travelnest.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> TravelNest. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP BUTTON ============ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
